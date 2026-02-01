@@ -1,0 +1,25 @@
+﻿Сборка начата 11.12.2024 12:21:32.
+Уровень детализации журнала: Normal.     1>Проект "D:\Лабы ОАИП\Lab18\zad5var15\zad5var15.vcxproj" в узле 2 (целевые объекты Build).
+     1>PrepareForBuild:
+         Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+         Создание каталога "D:\Лабы ОАИП\Lab18\Debug\".
+         Создание каталога "Debug\zad5var15.tlog\".
+       InitializeBuildStatus:
+         Создание "Debug\zad5var15.tlog\unsuccessfulbuild", так как было задано "AlwaysCreate".
+         Обращение к "Debug\zad5var15.tlog\unsuccessfulbuild".
+       ClCompile:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\bin\HostX86\x86\CL.exe /c /ZI /JMC /nologo /W3 /WX- /diagnostics:column /sdl /Od /Oy- /D WIN32 /D _DEBUG /D _CONSOLE /D _UNICODE /D UNICODE /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /permissive- /Fo"Debug\\" /Fd"Debug\vc143.pdb" /external:W3 /Gd /TP /analyze- /FC /errorReport:prompt zad5var15.cpp
+         zad5var15.cpp
+       Link:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\bin\HostX86\x86\link.exe /ERRORREPORT:PROMPT /OUT:"D:\Лабы ОАИП\Lab18\Debug\zad5var15.exe" /INCREMENTAL /ILK:"Debug\zad5var15.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:\Лабы ОАИП\Lab18\Debug\zad5var15.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:\Лабы ОАИП\Lab18\Debug\zad5var15.lib" /MACHINE:X86 Debug\zad5var15.obj
+         zad5var15.vcxproj -> D:\Лабы ОАИП\Lab18\Debug\zad5var15.exe
+       FinalizeBuildStatus:
+         Файл "Debug\zad5var15.tlog\unsuccessfulbuild" удаляется.
+         Обращение к "Debug\zad5var15.tlog\zad5var15.lastbuildstate".
+     1>Сборка проекта "D:\Лабы ОАИП\Lab18\zad5var15\zad5var15.vcxproj" завершена (целевые объекты Build).
+
+Сборка успешно завершена.
+    Предупреждений: 0
+    Ошибок: 0
+
+Прошло времени 00:00:01.17

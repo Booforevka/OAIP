@@ -1,0 +1,174 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab19\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2EF4922B-196D-498C-A28C-AF647BAF1BF0}|var13zad1\\var13zad1.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab19\\var13zad1\\var13zad1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2EF4922B-196D-498C-A28C-AF647BAF1BF0}|var13zad1\\var13zad1.vcxproj|solutionrelative:var13zad1\\var13zad1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADFEAA0A-D227-46DD-B11B-272ED70F78DB}|var11zad2\\var11zad2.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab19\\var11zad2\\var11zad2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{ADFEAA0A-D227-46DD-B11B-272ED70F78DB}|var11zad2\\var11zad2.vcxproj|solutionrelative:var11zad2\\var11zad2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14C7DD71-9D14-4244-A7E7-BE7827EF244A}|lab19\\lab19.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab19\\lab19\\var11zad1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{14C7DD71-9D14-4244-A7E7-BE7827EF244A}|lab19\\lab19.vcxproj|solutionrelative:lab19\\var11zad1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE5F9953-3903-4CFC-B1E3-FAA0696B0F22}|var1zad1\\var1zad1.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab19\\var1zad1\\var1zad1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{EE5F9953-3903-4CFC-B1E3-FAA0696B0F22}|var1zad1\\var1zad1.vcxproj|solutionrelative:var1zad1\\var1zad1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE5F9953-3903-4CFC-B1E3-FAA0696B0F22}|var1zad1\\var1zad1.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab19\\var1zad1\\FileB.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{EE5F9953-3903-4CFC-B1E3-FAA0696B0F22}|var1zad1\\var1zad1.vcxproj|solutionrelative:var1zad1\\FileB.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE5F9953-3903-4CFC-B1E3-FAA0696B0F22}|var1zad1\\var1zad1.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab19\\var1zad1\\FileC.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{EE5F9953-3903-4CFC-B1E3-FAA0696B0F22}|var1zad1\\var1zad1.vcxproj|solutionrelative:var1zad1\\FileC.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2062286-20F2-4654-A459-DFBD9B30AD08}|var1zad2\\var1zad2.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab19\\var1zad2\\var1zad2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C2062286-20F2-4654-A459-DFBD9B30AD08}|var1zad2\\var1zad2.vcxproj|solutionrelative:var1zad2\\var1zad2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2062286-20F2-4654-A459-DFBD9B30AD08}|var1zad2\\var1zad2.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab19\\var1zad2\\FileB.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{C2062286-20F2-4654-A459-DFBD9B30AD08}|var1zad2\\var1zad2.vcxproj|solutionrelative:var1zad2\\FileB.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2062286-20F2-4654-A459-DFBD9B30AD08}|var1zad2\\var1zad2.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab19\\var1zad2\\FileA.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{C2062286-20F2-4654-A459-DFBD9B30AD08}|var1zad2\\var1zad2.vcxproj|solutionrelative:var1zad2\\FileA.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 262,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FileB.txt",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab19\\var1zad2\\FileB.txt",
+              "RelativeDocumentMoniker": "var1zad2\\FileB.txt",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab19\\var1zad2\\FileB.txt",
+              "RelativeToolTip": "var1zad2\\FileB.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2024-12-18T10:45:02.968Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FileA.txt",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab19\\var1zad2\\FileA.txt",
+              "RelativeDocumentMoniker": "var1zad2\\FileA.txt",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab19\\var1zad2\\FileA.txt",
+              "RelativeToolTip": "var1zad2\\FileA.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2024-12-18T16:58:38.001Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "var13zad1.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab19\\var13zad1\\var13zad1.cpp",
+              "RelativeDocumentMoniker": "var13zad1\\var13zad1.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab19\\var13zad1\\var13zad1.cpp",
+              "RelativeToolTip": "var13zad1\\var13zad1.cpp",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-02-14T05:25:41.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "var11zad2.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab19\\var11zad2\\var11zad2.cpp",
+              "RelativeDocumentMoniker": "var11zad2\\var11zad2.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab19\\var11zad2\\var11zad2.cpp",
+              "RelativeToolTip": "var11zad2\\var11zad2.cpp",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-02-14T05:25:32.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "var11zad1.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab19\\lab19\\var11zad1.cpp",
+              "RelativeDocumentMoniker": "lab19\\var11zad1.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab19\\lab19\\var11zad1.cpp",
+              "RelativeToolTip": "lab19\\var11zad1.cpp",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-02-03T11:24:33.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "var1zad2.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab19\\var1zad2\\var1zad2.cpp",
+              "RelativeDocumentMoniker": "var1zad2\\var1zad2.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab19\\var1zad2\\var1zad2.cpp",
+              "RelativeToolTip": "var1zad2\\var1zad2.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-12-18T16:58:22.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FileC.txt",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab19\\var1zad1\\FileC.txt",
+              "RelativeDocumentMoniker": "var1zad1\\FileC.txt",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab19\\var1zad1\\FileC.txt",
+              "RelativeToolTip": "var1zad1\\FileC.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2024-12-18T16:54:57.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FileB.txt",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab19\\var1zad1\\FileB.txt",
+              "RelativeDocumentMoniker": "var1zad1\\FileB.txt",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab19\\var1zad1\\FileB.txt",
+              "RelativeToolTip": "var1zad1\\FileB.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2024-12-18T16:54:56.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "var1zad1.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab19\\var1zad1\\var1zad1.cpp",
+              "RelativeDocumentMoniker": "var1zad1\\var1zad1.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab19\\var1zad1\\var1zad1.cpp",
+              "RelativeToolTip": "var1zad1\\var1zad1.cpp",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAD4AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-12-18T16:54:52.617Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab06\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A64AA932-DF38-44BF-B819-A1E24944F27D}|dop6\\dop6.vcxproj|D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab06\\dop6\\dop6.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A64AA932-DF38-44BF-B819-A1E24944F27D}|dop6\\dop6.vcxproj|solutionrelative:dop6\\dop6.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD9AB89D-D17B-455E-BD45-984341CAF294}|Dop4\\Dop4.vcxproj|D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab06\\Dop4\\dop4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{CD9AB89D-D17B-455E-BD45-984341CAF294}|Dop4\\Dop4.vcxproj|solutionrelative:Dop4\\dop4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48DD8A44-3823-4451-ABA5-B46A5E04A9BC}|Dop1\\Dop1.vcxproj|D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab06\\Dop1\\Dop1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{48DD8A44-3823-4451-ABA5-B46A5E04A9BC}|Dop1\\Dop1.vcxproj|solutionrelative:Dop1\\Dop1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E036B60-16D4-4909-B216-6A9C29BB698D}|dowhile\\dowhile.vcxproj|D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab06\\dowhile\\Dvoynoycycle.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6E036B60-16D4-4909-B216-6A9C29BB698D}|dowhile\\dowhile.vcxproj|solutionrelative:dowhile\\Dvoynoycycle.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3905CCBE-67BC-4283-9E87-01FCD68AFF8F}|while\\while.vcxproj|D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab06\\while\\while.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3905CCBE-67BC-4283-9E87-01FCD68AFF8F}|while\\while.vcxproj|solutionrelative:while\\while.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34D4BCE8-00E8-4951-8373-6B71D81BA995}|lab06\\lab06.vcxproj|D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab06\\lab06\\for.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{34D4BCE8-00E8-4951-8373-6B71D81BA995}|lab06\\lab06.vcxproj|solutionrelative:lab06\\for.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "dop6.cpp",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab06\\dop6\\dop6.cpp",
+              "RelativeDocumentMoniker": "dop6\\dop6.cpp",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab06\\dop6\\dop6.cpp",
+              "RelativeToolTip": "dop6\\dop6.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-10-07T18:53:05.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "dop4.cpp",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab06\\Dop4\\dop4.cpp",
+              "RelativeDocumentMoniker": "Dop4\\dop4.cpp",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab06\\Dop4\\dop4.cpp",
+              "RelativeToolTip": "Dop4\\dop4.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-10-07T12:38:50.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dop1.cpp",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab06\\Dop1\\Dop1.cpp",
+              "RelativeDocumentMoniker": "Dop1\\Dop1.cpp",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab06\\Dop1\\Dop1.cpp",
+              "RelativeToolTip": "Dop1\\Dop1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-10-05T11:48:36.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Dvoynoycycle.cpp",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab06\\dowhile\\Dvoynoycycle.cpp",
+              "RelativeDocumentMoniker": "dowhile\\Dvoynoycycle.cpp",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab06\\dowhile\\Dvoynoycycle.cpp",
+              "RelativeToolTip": "dowhile\\Dvoynoycycle.cpp",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-10-03T13:37:59.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "while.cpp",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab06\\while\\while.cpp",
+              "RelativeDocumentMoniker": "while\\while.cpp",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab06\\while\\while.cpp",
+              "RelativeToolTip": "while\\while.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-10-03T13:29:43.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "for.cpp",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab06\\lab06\\for.cpp",
+              "RelativeDocumentMoniker": "lab06\\for.cpp",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\lab06\\lab06\\for.cpp",
+              "RelativeToolTip": "lab06\\for.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-10-02T16:54:30.625Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

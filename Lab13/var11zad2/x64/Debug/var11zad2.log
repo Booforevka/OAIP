@@ -1,0 +1,22 @@
+﻿Сборка начата 04.12.2024 20:12:02.
+Уровень детализации журнала: Normal.     1>Проект "D:\Лабы ОАИП\Lab13\var11zad2\var11zad2.vcxproj" в узле 2 (целевые объекты Build).
+     1>PrepareForBuild:
+         Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+       InitializeBuildStatus:
+         Создание "x64\Debug\var11zad2.tlog\unsuccessfulbuild", так как было задано "AlwaysCreate".
+         Обращение к "x64\Debug\var11zad2.tlog\unsuccessfulbuild".
+       ClCompile:
+         Для всех выходных данных обновления не требуется.
+       Link:
+         Для всех выходных данных обновления не требуется.
+         var11zad2.vcxproj -> D:\Лабы ОАИП\Lab13\x64\Debug\var11zad2.exe
+       FinalizeBuildStatus:
+         Файл "x64\Debug\var11zad2.tlog\unsuccessfulbuild" удаляется.
+         Обращение к "x64\Debug\var11zad2.tlog\var11zad2.lastbuildstate".
+     1>Сборка проекта "D:\Лабы ОАИП\Lab13\var11zad2\var11zad2.vcxproj" завершена (целевые объекты Build).
+
+Сборка успешно завершена.
+    Предупреждений: 0
+    Ошибок: 0
+
+Прошло времени 00:00:00.06

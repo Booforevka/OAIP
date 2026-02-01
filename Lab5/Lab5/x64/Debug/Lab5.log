@@ -1,0 +1,26 @@
+﻿Сборка начата 24.09.2024 21:30:39.
+Уровень детализации журнала: Normal.     1>Проект "D:\Лабы ОАИП\Lab5\Lab5\Lab5.vcxproj" в узле 2 (целевые объекты Build).
+     1>C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(531,5): warning MSB8028: промежуточный каталог (x64\Debug\) содержит файлы, которые используются совместно с другим проектом (Lab5.vcxproj).  Это может привести к ошибкам очистки и перестроения.
+         Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+     1>InitializeBuildStatus:
+         Обращение к "x64\Debug\4zad.tlog\unsuccessfulbuild".
+       ClCompile:
+         Для всех выходных данных обновления не требуется.
+       Link:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\bin\HostX64\x64\link.exe /ERRORREPORT:PROMPT /OUT:"D:\Лабы ОАИП\Lab5\x64\Debug\4zad.exe" /INCREMENTAL /ILK:"x64\Debug\4zad.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:\Лабы ОАИП\Lab5\x64\Debug\4zad.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:\Лабы ОАИП\Lab5\x64\Debug\4zad.lib" /MACHINE:X64 x64\Debug\main.obj
+         Lab5.vcxproj -> D:\Лабы ОАИП\Lab5\x64\Debug\4zad.exe
+       FinalizeBuildStatus:
+         Файл "x64\Debug\4zad.tlog\unsuccessfulbuild" удаляется.
+         Обращение к "x64\Debug\4zad.tlog\4zad.lastbuildstate".
+     1>Сборка проекта "D:\Лабы ОАИП\Lab5\Lab5\Lab5.vcxproj" завершена (целевые объекты Build).
+
+Сборка успешно завершена.
+
+       "D:\Лабы ОАИП\Lab5\Lab5\Lab5.vcxproj" (целевой объект Build ) (1) ->
+       (Целевой объект PrepareForBuild) -> 
+         C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(531,5): warning MSB8028: промежуточный каталог (x64\Debug\) содержит файлы, которые используются совместно с другим проектом (Lab5.vcxproj).  Это может привести к ошибкам очистки и перестроения.
+
+    Предупреждений: 1
+    Ошибок: 0
+
+Прошло времени 00:00:00.10

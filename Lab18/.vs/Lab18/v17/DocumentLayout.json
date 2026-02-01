@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab18\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B529D37E-3C5A-4082-81F6-D27E23C780C9}|zad5var1\\zad5var1.vcxproj|D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab18\\zad5var1\\zad5var1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B529D37E-3C5A-4082-81F6-D27E23C780C9}|zad5var1\\zad5var1.vcxproj|solutionrelative:zad5var1\\zad5var1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B7ECAEC-6D21-4697-850D-21A688CF0908}|zad5var15\\zad5var15.vcxproj|D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab18\\zad5var15\\zad5var15.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5B7ECAEC-6D21-4697-850D-21A688CF0908}|zad5var15\\zad5var15.vcxproj|solutionrelative:zad5var15\\zad5var15.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5BB7F85-7C38-4F5E-A668-34CD8E19F873}|zad5var13\\zad5var13.vcxproj|D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab18\\zad5var13\\zad5var13.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E5BB7F85-7C38-4F5E-A668-34CD8E19F873}|zad5var13\\zad5var13.vcxproj|solutionrelative:zad5var13\\zad5var13.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A19757E-6C8D-4F48-AFE8-8D445E07E910}|zad5var11\\zad5var11.vcxproj|D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab18\\zad5var11\\zad5var11.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5A19757E-6C8D-4F48-AFE8-8D445E07E910}|zad5var11\\zad5var11.vcxproj|solutionrelative:zad5var11\\zad5var11.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDD16C08-A161-4825-84B4-D83ED33C9F3D}|Lab18\\Lab18.vcxproj|D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab18\\Lab18\\zad4var11.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{EDD16C08-A161-4825-84B4-D83ED33C9F3D}|Lab18\\Lab18.vcxproj|solutionrelative:Lab18\\zad4var11.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 262,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "zad5var1.cpp",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab18\\zad5var1\\zad5var1.cpp",
+              "RelativeDocumentMoniker": "zad5var1\\zad5var1.cpp",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab18\\zad5var1\\zad5var1.cpp",
+              "RelativeToolTip": "zad5var1\\zad5var1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-12-11T09:22:39.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "zad5var15.cpp",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab18\\zad5var15\\zad5var15.cpp",
+              "RelativeDocumentMoniker": "zad5var15\\zad5var15.cpp",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab18\\zad5var15\\zad5var15.cpp",
+              "RelativeToolTip": "zad5var15\\zad5var15.cpp",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-12-11T08:59:22.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "zad5var13.cpp",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab18\\zad5var13\\zad5var13.cpp",
+              "RelativeDocumentMoniker": "zad5var13\\zad5var13.cpp",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab18\\zad5var13\\zad5var13.cpp",
+              "RelativeToolTip": "zad5var13\\zad5var13.cpp",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-12-11T08:43:14.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "zad5var11.cpp",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab18\\zad5var11\\zad5var11.cpp",
+              "RelativeDocumentMoniker": "zad5var11\\zad5var11.cpp",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab18\\zad5var11\\zad5var11.cpp",
+              "RelativeToolTip": "zad5var11\\zad5var11.cpp",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAACkAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-12-10T20:59:17.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "zad4var11.cpp",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab18\\Lab18\\zad4var11.cpp",
+              "RelativeDocumentMoniker": "Lab18\\zad4var11.cpp",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab18\\Lab18\\zad4var11.cpp",
+              "RelativeToolTip": "Lab18\\zad4var11.cpp",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-12-10T19:05:18.93Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

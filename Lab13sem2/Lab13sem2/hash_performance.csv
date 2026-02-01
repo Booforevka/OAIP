@@ -1,0 +1,5 @@
+TableSize,Elements,LoadFactor,AvgSearchTime(ns),CollisionRate
+16,14,0.4375,342.857,0
+32,27,0.421875,264.286,3.57143
+64,56,0.4375,459.649,1.75439
+128,115,0.449219,426,0

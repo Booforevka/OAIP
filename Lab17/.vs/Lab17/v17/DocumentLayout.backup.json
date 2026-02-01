@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab17\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C0D9819E-9BCC-4E5E-8FA7-D4C1F1D9F251}|var1\\var1.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab17\\var1\\var1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C0D9819E-9BCC-4E5E-8FA7-D4C1F1D9F251}|var1\\var1.vcxproj|solutionrelative:var1\\var1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FD1AA95-84FC-446D-B039-1E9D8BE98F06}|var15\\var15.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab17\\var15\\var15.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9FD1AA95-84FC-446D-B039-1E9D8BE98F06}|var15\\var15.vcxproj|solutionrelative:var15\\var15.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E849D3E7-DA67-46E7-9259-E40B6914279C}|var13\\var13.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab17\\var13\\var13.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E849D3E7-DA67-46E7-9259-E40B6914279C}|var13\\var13.vcxproj|solutionrelative:var13\\var13.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760407A1-D42A-4411-A1B6-373056FB3121}|Lab17\\Lab17.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab17\\Lab17\\var11.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{760407A1-D42A-4411-A1B6-373056FB3121}|Lab17\\Lab17.vcxproj|solutionrelative:Lab17\\var11.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 262,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "var1.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab17\\var1\\var1.cpp",
+              "RelativeDocumentMoniker": "var1\\var1.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab17\\var1\\var1.cpp",
+              "RelativeToolTip": "var1\\var1.cpp",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAAALsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-12-10T08:20:17.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "var15.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab17\\var15\\var15.cpp",
+              "RelativeDocumentMoniker": "var15\\var15.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab17\\var15\\var15.cpp",
+              "RelativeToolTip": "var15\\var15.cpp",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAAAIcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-12-10T07:43:44.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "var13.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab17\\var13\\var13.cpp",
+              "RelativeDocumentMoniker": "var13\\var13.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab17\\var13\\var13.cpp",
+              "RelativeToolTip": "var13\\var13.cpp",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAEgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-12-09T10:26:40.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "var11.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab17\\Lab17\\var11.cpp",
+              "RelativeDocumentMoniker": "Lab17\\var11.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab17\\Lab17\\var11.cpp",
+              "RelativeToolTip": "Lab17\\var11.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-12-08T17:55:56.382Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

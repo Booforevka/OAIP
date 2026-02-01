@@ -1,0 +1,93 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab08\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{170781C7-EA88-4FF6-A338-EE6A779763CA}|dop4\\dop4.vcxproj|D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab08\\dop4\\dop4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{170781C7-EA88-4FF6-A338-EE6A779763CA}|dop4\\dop4.vcxproj|solutionrelative:dop4\\dop4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C33DE720-BAE8-4528-B515-1502BA11F9FF}|Lab08\\Lab08.vcxproj|D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab08\\Lab08\\Zad4 11var.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C33DE720-BAE8-4528-B515-1502BA11F9FF}|Lab08\\Lab08.vcxproj|solutionrelative:Lab08\\Zad4 11var.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8FE17E4-B36F-4F84-AE8C-8A8B6A934142}|dop5\\dop5.vcxproj|D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab08\\dop5\\dop5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A8FE17E4-B36F-4F84-AE8C-8A8B6A934142}|dop5\\dop5.vcxproj|solutionrelative:dop5\\dop5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F28C312-4AC6-4764-A18D-84CA93B508A5}|dop1\\dop1.vcxproj|D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab08\\dop1\\dop1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7F28C312-4AC6-4764-A18D-84CA93B508A5}|dop1\\dop1.vcxproj|solutionrelative:dop1\\dop1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 262,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "dop1.cpp",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab08\\dop1\\dop1.cpp",
+              "RelativeDocumentMoniker": "dop1\\dop1.cpp",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab08\\dop1\\dop1.cpp",
+              "RelativeToolTip": "dop1\\dop1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-10-23T16:36:26.875Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Zad4 11var.cpp",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab08\\Lab08\\Zad4 11var.cpp",
+              "RelativeDocumentMoniker": "Lab08\\Zad4 11var.cpp",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab08\\Lab08\\Zad4 11var.cpp",
+              "RelativeToolTip": "Lab08\\Zad4 11var.cpp",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAABAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-10-23T16:31:05.814Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "dop5.cpp",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab08\\dop5\\dop5.cpp",
+              "RelativeDocumentMoniker": "dop5\\dop5.cpp",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab08\\dop5\\dop5.cpp",
+              "RelativeToolTip": "dop5\\dop5.cpp",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-10-23T10:40:01.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "dop4.cpp",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab08\\dop4\\dop4.cpp",
+              "RelativeDocumentMoniker": "dop4\\dop4.cpp",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab08\\dop4\\dop4.cpp",
+              "RelativeToolTip": "dop4\\dop4.cpp",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-10-23T10:36:08.387Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab13\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{58ECE962-A7EE-4C94-97A6-EE045202049B}|dop1\\dop1.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab13\\Lab13\\dop1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{58ECE962-A7EE-4C94-97A6-EE045202049B}|dop1\\dop1.vcxproj|solutionrelative:Lab13\\dop1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4BE3933-F6C4-44B8-81A0-B1F1A3413084}|dop4\\dop4.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab13\\dop4\\dop4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E4BE3933-F6C4-44B8-81A0-B1F1A3413084}|dop4\\dop4.vcxproj|solutionrelative:dop4\\dop4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F106C54-4F7E-4B72-8F58-17557BF6FC96}|dop2\\dop2.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab13\\dop2\\dop3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3F106C54-4F7E-4B72-8F58-17557BF6FC96}|dop2\\dop2.vcxproj|solutionrelative:dop2\\dop3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF509ED7-2729-4698-886F-15849A3ABB14}|var11zad2\\var11zad2.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab13\\var11zad2\\var11zad2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{EF509ED7-2729-4698-886F-15849A3ABB14}|var11zad2\\var11zad2.vcxproj|solutionrelative:var11zad2\\var11zad2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{687044B8-CBCD-4E44-ACAA-D1C499D1D878}|Lab13\\Lab13.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab13\\Lab13\\Var11zad1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{687044B8-CBCD-4E44-ACAA-D1C499D1D878}|Lab13\\Lab13.vcxproj|solutionrelative:Lab13\\Var11zad1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 237,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "dop3.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab13\\dop2\\dop3.cpp",
+              "RelativeDocumentMoniker": "dop2\\dop3.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab13\\dop2\\dop3.cpp",
+              "RelativeToolTip": "dop2\\dop3.cpp",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-12-04T16:37:29.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "dop1.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab13\\Lab13\\dop1.cpp",
+              "RelativeDocumentMoniker": "Lab13\\dop1.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab13\\Lab13\\dop1.cpp",
+              "RelativeToolTip": "Lab13\\dop1.cpp",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB4AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-12-04T16:36:20.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "dop4.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab13\\dop4\\dop4.cpp",
+              "RelativeDocumentMoniker": "dop4\\dop4.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab13\\dop4\\dop4.cpp",
+              "RelativeToolTip": "dop4\\dop4.cpp",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-11-27T16:54:00.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "var11zad2.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab13\\var11zad2\\var11zad2.cpp",
+              "RelativeDocumentMoniker": "var11zad2\\var11zad2.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab13\\var11zad2\\var11zad2.cpp",
+              "RelativeToolTip": "var11zad2\\var11zad2.cpp",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-11-27T16:31:11.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Var11zad1.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab13\\Lab13\\Var11zad1.cpp",
+              "RelativeDocumentMoniker": "Lab13\\Var11zad1.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab13\\Lab13\\Var11zad1.cpp",
+              "RelativeToolTip": "Lab13\\Var11zad1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-11-27T16:31:10.032Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

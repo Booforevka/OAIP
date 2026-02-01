@@ -1,0 +1,107 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab10\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{689D3348-220D-4C74-B764-50D2982D4030}|Zad7dop1\\Zad7dop1.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab10\\Zad7dop1\\Zad7dop1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{689D3348-220D-4C74-B764-50D2982D4030}|Zad7dop1\\Zad7dop1.vcxproj|solutionrelative:Zad7dop1\\Zad7dop1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39921EEB-413A-4D5A-92D6-A144729B03DE}|zad5.2\\zad5.2.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab10\\zad5.2\\Zad5.2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{39921EEB-413A-4D5A-92D6-A144729B03DE}|zad5.2\\zad5.2.vcxproj|solutionrelative:zad5.2\\Zad5.2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26F1B72A-4433-489F-8A80-64F5B1422CD5}|Lab10\\Lab10.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab10\\Lab10\\Zad5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{26F1B72A-4433-489F-8A80-64F5B1422CD5}|Lab10\\Lab10.vcxproj|solutionrelative:Lab10\\Zad5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BAFBCC4-762C-462C-985F-9472E6721293}|Zad7dop2\\Zad7dop2.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab10\\Zad7dop2\\Zad7dop2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6BAFBCC4-762C-462C-985F-9472E6721293}|Zad7dop2\\Zad7dop2.vcxproj|solutionrelative:Zad7dop2\\Zad7dop2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AFD3276-41C6-40B5-B84A-FF495709E31D}|Zad7dop3\\Zad7dop3.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab10\\Zad7dop3\\Zad7dop3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2AFD3276-41C6-40B5-B84A-FF495709E31D}|Zad7dop3\\Zad7dop3.vcxproj|solutionrelative:Zad7dop3\\Zad7dop3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 262,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Zad5.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab10\\Lab10\\Zad5.cpp",
+              "RelativeDocumentMoniker": "Lab10\\Zad5.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab10\\Lab10\\Zad5.cpp",
+              "RelativeToolTip": "Lab10\\Zad5.cpp",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-11-12T08:18:18.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Zad5.2.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab10\\zad5.2\\Zad5.2.cpp",
+              "RelativeDocumentMoniker": "zad5.2\\Zad5.2.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab10\\zad5.2\\Zad5.2.cpp",
+              "RelativeToolTip": "zad5.2\\Zad5.2.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-11-06T16:32:12.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Zad7dop3.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab10\\Zad7dop3\\Zad7dop3.cpp",
+              "RelativeDocumentMoniker": "Zad7dop3\\Zad7dop3.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab10\\Zad7dop3\\Zad7dop3.cpp",
+              "RelativeToolTip": "Zad7dop3\\Zad7dop3.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-11-05T19:07:54.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Zad7dop1.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab10\\Zad7dop1\\Zad7dop1.cpp",
+              "RelativeDocumentMoniker": "Zad7dop1\\Zad7dop1.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab10\\Zad7dop1\\Zad7dop1.cpp",
+              "RelativeToolTip": "Zad7dop1\\Zad7dop1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-11-05T19:04:18.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Zad7dop2.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab10\\Zad7dop2\\Zad7dop2.cpp",
+              "RelativeDocumentMoniker": "Zad7dop2\\Zad7dop2.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab10\\Zad7dop2\\Zad7dop2.cpp",
+              "RelativeToolTip": "Zad7dop2\\Zad7dop2.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-11-05T18:47:40.376Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

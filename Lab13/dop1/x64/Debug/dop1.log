@@ -1,0 +1,31 @@
+﻿Сборка начата 08.12.2024 18:06:30.
+Уровень детализации журнала: Normal.     1>Проект "D:\Уник\Лабы ОАИП\Lab13\dop1\dop1.vcxproj" в узле 2 (целевые объекты Build).
+     1>PrepareForBuild:
+         Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+       InitializeBuildStatus:
+         Создание "x64\Debug\dop1.tlog\unsuccessfulbuild", так как было задано "AlwaysCreate".
+         Обращение к "x64\Debug\dop1.tlog\unsuccessfulbuild".
+       ClCompile:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\bin\HostX64\x64\CL.exe /c /ZI /JMC /nologo /W3 /WX- /diagnostics:column /sdl /Od /D _DEBUG /D _CONSOLE /D _UNICODE /D UNICODE /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /permissive- /Fo"x64\Debug\\" /Fd"x64\Debug\vc143.pdb" /external:W3 /Gd /TP /FC /errorReport:prompt ..\Lab13\dop1.cpp
+         dop1.cpp
+     1>D:\Уник\Лабы ОАИП\Lab13\Lab13\dop1.cpp(27,20): warning C4267: +=: преобразование из "size_t" в "int"; возможна потеря данных
+       Link:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\bin\HostX64\x64\link.exe /ERRORREPORT:PROMPT /OUT:"D:\Уник\Лабы ОАИП\Lab13\x64\Debug\dop1.exe" /INCREMENTAL /ILK:"x64\Debug\dop1.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:\Уник\Лабы ОАИП\Lab13\x64\Debug\dop1.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:\Уник\Лабы ОАИП\Lab13\x64\Debug\dop1.lib" /MACHINE:X64 x64\Debug\dop1.obj
+         dop1.vcxproj -> D:\Уник\Лабы ОАИП\Lab13\x64\Debug\dop1.exe
+       TlogCleanup:
+         Следующие элементы будут удалены из tlogs, так как они были удалены из проекта или сборки: D:\Лабы ОАИП\Lab13\Lab13\dop1.cpp.
+       FinalizeBuildStatus:
+         Файл "x64\Debug\dop1.tlog\unsuccessfulbuild" удаляется.
+         Обращение к "x64\Debug\dop1.tlog\dop1.lastbuildstate".
+     1>Сборка проекта "D:\Уник\Лабы ОАИП\Lab13\dop1\dop1.vcxproj" завершена (целевые объекты Build).
+
+Сборка успешно завершена.
+
+       "D:\Уник\Лабы ОАИП\Lab13\dop1\dop1.vcxproj" (целевой объект Build ) (1) ->
+       (Целевой объект ClCompile) -> 
+         D:\Уник\Лабы ОАИП\Lab13\Lab13\dop1.cpp(27,20): warning C4267: +=: преобразование из "size_t" в "int"; возможна потеря данных
+
+    Предупреждений: 1
+    Ошибок: 0
+
+Прошло времени 00:00:00.77

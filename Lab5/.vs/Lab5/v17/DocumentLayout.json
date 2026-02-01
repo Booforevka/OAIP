@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{43B0EE99-BA9F-4C94-A599-889EA2AC8AB8}|Lab5\\Lab5.vcxproj|D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab5\\Lab5\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{43B0EE99-BA9F-4C94-A599-889EA2AC8AB8}|Lab5\\Lab5.vcxproj|solutionrelative:Lab5\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DFEDDA3-1B48-43BA-B530-064AEFB56080}|dopzad\\dopzad.vcxproj|D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab5\\dopzad\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9DFEDDA3-1B48-43BA-B530-064AEFB56080}|dopzad\\dopzad.vcxproj|solutionrelative:dopzad\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2B5FF7C-2EFC-43A5-99D8-1B6F4B286979}|6zad\\6zad.vcxproj|D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab5\\6zad\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2B5FF7C-2EFC-43A5-99D8-1B6F4B286979}|6zad\\6zad.vcxproj|solutionrelative:6zad\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0666659D-4A3D-4B3C-A404-4BB30E5E0529}|11zad\\11zad.vcxproj|D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab5\\11zad\\11variant.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0666659D-4A3D-4B3C-A404-4BB30E5E0529}|11zad\\11zad.vcxproj|solutionrelative:11zad\\11variant.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 262,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab5\\Lab5\\main.cpp",
+              "RelativeDocumentMoniker": "Lab5\\main.cpp",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab5\\Lab5\\main.cpp",
+              "RelativeToolTip": "Lab5\\main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-10-09T17:14:28.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "main.cpp",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab5\\dopzad\\main.cpp",
+              "RelativeDocumentMoniker": "dopzad\\main.cpp",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab5\\dopzad\\main.cpp",
+              "RelativeToolTip": "dopzad\\main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-09-25T16:56:15.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "main.cpp",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab5\\6zad\\main.cpp",
+              "RelativeDocumentMoniker": "6zad\\main.cpp",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab5\\6zad\\main.cpp",
+              "RelativeToolTip": "6zad\\main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-09-25T16:44:33.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "11variant.cpp",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab5\\11zad\\11variant.cpp",
+              "RelativeDocumentMoniker": "11zad\\11variant.cpp",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Lab5\\11zad\\11variant.cpp",
+              "RelativeToolTip": "11zad\\11variant.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-09-25T16:41:35.259Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+﻿Сборка начата 25.04.2025 8:05:42.
+Уровень детализации журнала: Normal.     1>Проект "D:\Уник\Лабы\Лабы ОАИП\Lab08sem02\Lab08sem02\Lab08sem02.vcxproj" в узле 2 (целевые объекты Build).
+     1>PrepareForBuild:
+         Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+       InitializeBuildStatus:
+         Создание "x64\Debug\Lab08sem02.tlog\unsuccessfulbuild", так как было задано "AlwaysCreate".
+         Обращение к "x64\Debug\Lab08sem02.tlog\unsuccessfulbuild".
+       ClCompile:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\bin\HostX64\x64\CL.exe /c /ZI /JMC /nologo /W3 /WX- /diagnostics:column /sdl /Od /D _DEBUG /D _CONSOLE /D _UNICODE /D UNICODE /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /permissive- /Fo"x64\Debug\\" /Fd"x64\Debug\vc143.pdb" /external:W3 /Gd /TP /FC /errorReport:prompt Lab08sem02.cpp
+         Lab08sem02.cpp
+     1>D:\Уник\Лабы\Лабы ОАИП\Lab08sem02\Lab08sem02\Lab08sem02.cpp(20,1): warning C4715: primer2: значение возвращается не при всех путях выполнения
+     1>D:\Уник\Лабы\Лабы ОАИП\Lab08sem02\Lab08sem02\Lab08sem02.cpp(11,1): warning C4715: primer: значение возвращается не при всех путях выполнения
+       Link:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\bin\HostX64\x64\link.exe /ERRORREPORT:PROMPT /OUT:"D:\Уник\Лабы\Лабы ОАИП\Lab08sem02\x64\Debug\Lab08sem02.exe" /INCREMENTAL /ILK:"x64\Debug\Lab08sem02.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:\Уник\Лабы\Лабы ОАИП\Lab08sem02\x64\Debug\Lab08sem02.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:\Уник\Лабы\Лабы ОАИП\Lab08sem02\x64\Debug\Lab08sem02.lib" /MACHINE:X64 x64\Debug\Lab08sem02.obj
+         Lab08sem02.vcxproj -> D:\Уник\Лабы\Лабы ОАИП\Lab08sem02\x64\Debug\Lab08sem02.exe
+       FinalizeBuildStatus:
+         Файл "x64\Debug\Lab08sem02.tlog\unsuccessfulbuild" удаляется.
+         Обращение к "x64\Debug\Lab08sem02.tlog\Lab08sem02.lastbuildstate".
+     1>Сборка проекта "D:\Уник\Лабы\Лабы ОАИП\Lab08sem02\Lab08sem02\Lab08sem02.vcxproj" завершена (целевые объекты Build).
+
+Сборка успешно завершена.
+
+       "D:\Уник\Лабы\Лабы ОАИП\Lab08sem02\Lab08sem02\Lab08sem02.vcxproj" (целевой объект Build ) (1) ->
+       (Целевой объект ClCompile) -> 
+         D:\Уник\Лабы\Лабы ОАИП\Lab08sem02\Lab08sem02\Lab08sem02.cpp(20,1): warning C4715: primer2: значение возвращается не при всех путях выполнения
+         D:\Уник\Лабы\Лабы ОАИП\Lab08sem02\Lab08sem02\Lab08sem02.cpp(11,1): warning C4715: primer: значение возвращается не при всех путях выполнения
+
+    Предупреждений: 2
+    Ошибок: 0
+
+Прошло времени 00:00:00.93

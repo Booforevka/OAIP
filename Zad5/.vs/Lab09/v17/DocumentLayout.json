@@ -1,0 +1,123 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Zad5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E8B89CB2-DF91-4090-BB28-00FA3208DA0C}|Zad5\\Zad5.vcxproj|D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Zad5\\Zad5\\Zad5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E8B89CB2-DF91-4090-BB28-00FA3208DA0C}|Zad5\\Zad5.vcxproj|solutionrelative:Zad5\\Zad5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D2D2598-FD2D-4C32-B44C-9EBF607BC5C9}|Zad5dop3\\Zad5dop3.vcxproj|D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Zad5\\Zad5dop3\\Zad5dop3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4D2D2598-FD2D-4C32-B44C-9EBF607BC5C9}|Zad5dop3\\Zad5dop3.vcxproj|solutionrelative:Zad5dop3\\Zad5dop3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCF203D0-8108-47E0-8C3C-4AC49F996901}|Zad6\\Zad6.vcxproj|D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Zad5\\Zad6\\Zad6.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{CCF203D0-8108-47E0-8C3C-4AC49F996901}|Zad6\\Zad6.vcxproj|solutionrelative:Zad6\\Zad6.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEE6EA3C-C3BD-43A7-8F2B-771C41A70F66}|Zad5dop2\\Zad5dop2.vcxproj|D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Zad5\\Zad5dop2\\Zad5dop2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DEE6EA3C-C3BD-43A7-8F2B-771C41A70F66}|Zad5dop2\\Zad5dop2.vcxproj|solutionrelative:Zad5dop2\\Zad5dop2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC058240-3CB7-4179-9C01-12EA2ECD1B76}|Zad6dop1\\Zad6dop1.vcxproj|D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Zad5\\Zad6dop1\\Zad6dop1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{CC058240-3CB7-4179-9C01-12EA2ECD1B76}|Zad6dop1\\Zad6dop1.vcxproj|solutionrelative:Zad6dop1\\Zad6dop1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B5C4EFE-D5B7-4A03-A913-DCFC9C792695}|Zad5dop1\\Zad5dop1.vcxproj|D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Zad5\\Zad5dop1\\Zad5dop1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4B5C4EFE-D5B7-4A03-A913-DCFC9C792695}|Zad5dop1\\Zad5dop1.vcxproj|solutionrelative:Zad5dop1\\Zad5dop1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 262,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Zad5.cpp",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Zad5\\Zad5\\Zad5.cpp",
+              "RelativeDocumentMoniker": "Zad5\\Zad5.cpp",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Zad5\\Zad5\\Zad5.cpp",
+              "RelativeToolTip": "Zad5\\Zad5.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-10-30T10:01:40.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Zad5dop2.cpp",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Zad5\\Zad5dop2\\Zad5dop2.cpp",
+              "RelativeDocumentMoniker": "Zad5dop2\\Zad5dop2.cpp",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Zad5\\Zad5dop2\\Zad5dop2.cpp",
+              "RelativeToolTip": "Zad5dop2\\Zad5dop2.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-10-30T16:38:41.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Zad5dop1.cpp",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Zad5\\Zad5dop1\\Zad5dop1.cpp",
+              "RelativeDocumentMoniker": "Zad5dop1\\Zad5dop1.cpp",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Zad5\\Zad5dop1\\Zad5dop1.cpp",
+              "RelativeToolTip": "Zad5dop1\\Zad5dop1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-10-30T16:38:22.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Zad5dop3.cpp",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Zad5\\Zad5dop3\\Zad5dop3.cpp",
+              "RelativeDocumentMoniker": "Zad5dop3\\Zad5dop3.cpp",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Zad5\\Zad5dop3\\Zad5dop3.cpp",
+              "RelativeToolTip": "Zad5dop3\\Zad5dop3.cpp",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-10-30T16:38:08.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Zad6.cpp",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Zad5\\Zad6\\Zad6.cpp",
+              "RelativeDocumentMoniker": "Zad6\\Zad6.cpp",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Zad5\\Zad6\\Zad6.cpp",
+              "RelativeToolTip": "Zad6\\Zad6.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-10-30T10:01:43.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Zad6dop1.cpp",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Zad5\\Zad6dop1\\Zad6dop1.cpp",
+              "RelativeDocumentMoniker": "Zad6dop1\\Zad6dop1.cpp",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B \u041E\u0410\u0418\u041F\\Zad5\\Zad6dop1\\Zad6dop1.cpp",
+              "RelativeToolTip": "Zad6dop1\\Zad6dop1.cpp",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAEAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-10-28T22:31:06.867Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
